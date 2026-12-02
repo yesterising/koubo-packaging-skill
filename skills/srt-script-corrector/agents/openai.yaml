@@ -1,0 +1,4 @@
+interface:
+  display_name: "口播脚本校正 SRT"
+  short_description: "依据口播脚本校正识别错字与断句，保留字幕时间轴并输出修改记录"
+  default_prompt: "使用 $srt-script-corrector，根据我提供的口播脚本校正 SRT，保留时间轴并标出不确定项。"
